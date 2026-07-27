@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MAKE PIXELART | FUSION ENTERTAINMENT IA</title>
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&display=swap');
+
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Orbitron',sans-serif;
+}
+
+
+body{
+
+background:#050510;
+color:white;
+min-height:100vh;
+padding:40px;
+
+}
+
+
+body::before{
+
+content:"";
+position:fixed;
+inset:0;
+
+background:
+linear-gradient(90deg,transparent 95%,#00c8ff22),
+linear-gradient(0deg,transparent 95%,#8a2eff22);
+
+background-size:50px 50px;
+
+z-index:-1;
+
+}
+
+
+
+header{
+
+text-align:center;
+margin-bottom:40px;
+
+}
+
+
+
+h1{
+
+font-size:45px;
+
+background:linear-gradient(
+90deg,
+#00ff88,
+#8a2eff,
+#00c8ff
+);
+
+-webkit-background-clip:text;
+color:transparent;
+
+text-shadow:
+0 0 20px #00ff88;
+
+}
+
+
+header p{
+
+color:#aaa;
+margin-top:15px;
+
+}
+
+
+
+/* PANEL */
+
+
+.panel{
+
+max-width:800px;
+margin:auto;
+
+background:#111522dd;
+
+border:2px solid #00ff88;
+
+border-radius:25px;
+
+padding:35px;
+
+box-shadow:
+0 0 30px #00ff8844;
+
+}
+
+
+
+label{
+
+display:block;
+
+margin-top:20px;
+
+color:#8a2eff;
+
+}
+
+
+
+textarea{
+
+width:100%;
+
+height:150px;
+
+margin-top:10px;
+
+background:#050510;
+
+color:white;
+
+border:1px solid #00c8ff;
+
+border-radius:15px;
+
+padding:15px;
+
+resize:none;
+
+}
+
+
+
+select{
+
+width:100%;
+
+margin-top:10px;
+
+padding:15px;
+
+background:#050510;
+
+color:white;
+
+border:1px solid #8a2eff;
+
+border-radius:15px;
+
+}
+
+
+
+button{
+
+width:100%;
+
+margin-top:35px;
+
+padding:18px;
+
+border-radius:30px;
+
+background:#050510;
+
+color:white;
+
+border:2px solid #00ff88;
+
+font-size:18px;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+
+
+button:hover{
+
+background:#00ff88;
+
+color:black;
+
+box-shadow:
+
+0 0 30px #00ff88;
+
+}
+
+
+
+/* RESULTADO */
+
+
+.result{
+
+margin-top:35px;
+
+padding:25px;
+
+background:#080912;
+
+border-radius:20px;
+
+border:1px solid #00c8ff;
+
+text-align:center;
+
+}
+
+
+
+.result h2{
+
+color:#00c8ff;
+
+}
+
+
+
+.download{
+
+display:inline-block;
+
+margin-top:20px;
+
+padding:12px 25px;
+
+border-radius:20px;
+
+border:2px solid #8a2eff;
+
+color:white;
+
+text-decoration:none;
+
+}
+
+
+.download:hover{
+
+background:#8a2eff;
+
+}
+
+
+
+</style>
+
+
+</head>
+
+
+<body>
+
+
+
+<header>
+
+<h1>
+🖌️ MAKE PIXELART
+</h1>
+
+
+<p>
+Genera pixel art desde una descripción con inteligencia artificial
+</p>
+
+
+</header>
+
+
+
+<div class="panel">
+
+
+<label>
+Descripción del Pixel Art
+</label>
+
+
+<textarea placeholder="Ejemplo: Un guerrero pixel art con armadura azul, espada brillante y estilo videojuego retro..."></textarea>
+
+
+
+
+<label>
+Resolución
+</label>
+
+
+<select>
+
+<option>8x8</option>
+
+<option>16x16</option>
+
+<option>32x32</option>
+
+<option>64x64</option>
+
+<option>128x128</option>
+
+</select>
+
+
+
+
+<label>
+Estilo artístico
+</label>
+
+
+<select>
+
+<option>Minecraft Pixel</option>
+
+<option>Retro NES</option>
+
+<option>GameBoy</option>
+
+<option>Fantasy</option>
+
+<option>Cyberpunk</option>
+
+<option>Cartoon</option>
+
+</select>
+
+
+
+
+<button onclick="generarPixelArt()">
+
+⚡ GENERAR PIXELART
+
+</button>
+
+
+
+
+<div class="result">
+
+
+<h2>
+Resultado IA
+</h2>
+
+
+<p>
+
+Aquí aparecerá el pixel art generado:
+
+<br><br>
+
+🖼️ imagen.png
+
+<br>
+
+🎨 Pixel Art creado
+
+<br>
+
+✨ Alta calidad
+
+</p>
+
+
+<a class="download" href="#">
+
+DESCARGAR PNG
+
+</a>
+
+
+</div>
+
+
+</div>
+
+
+
+
+<script>
+
+
+function generarPixelArt(){
+
+
+let resultado=document.querySelector(".result");
+
+
+resultado.innerHTML=`
+
+<h2>
+🧠 CREANDO PIXEL ART...
+</h2>
+
+
+<p>
+
+Analizando descripción...<br>
+
+Creando píxeles...<br>
+
+Aplicando estilo...<br>
+
+Optimizando imagen...
+
+</p>
+
+`;
+
+
+
+setTimeout(()=>{
+
+
+resultado.innerHTML=`
+
+<h2>
+✅ PIXEL ART CREADO
+</h2>
+
+
+<p>
+
+🖼️ imagen.png
+
+<br>
+
+🎨 Pixel Art generado
+
+<br>
+
+📦 Listo para usar
+
+</p>
+
+
+
+<a class="download" href="#">
+
+DESCARGAR PNG
+
+</a>
+
+
+`;
+
+},3000);
+
+
+
+}
+
+
+</script>
+
+
+
+</body>
+
+</html>
