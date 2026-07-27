@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MAKE TEXTURE | FUSION ENTERTAINMENT IA</title>
+
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&display=swap');
+
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Orbitron',sans-serif;
+}
+
+
+body{
+
+background:#050510;
+color:white;
+min-height:100vh;
+padding:40px;
+
+}
+
+
+body::before{
+
+content:"";
+position:fixed;
+inset:0;
+
+background:
+linear-gradient(90deg,transparent 95%,#00c8ff22),
+linear-gradient(0deg,transparent 95%,#8a2eff22);
+
+background-size:50px 50px;
+
+z-index:-1;
+
+}
+
+
+
+header{
+
+text-align:center;
+margin-bottom:40px;
+
+}
+
+
+
+h1{
+
+font-size:45px;
+
+background:linear-gradient(
+90deg,
+#00ff88,
+#8a2eff,
+#00c8ff
+);
+
+-webkit-background-clip:text;
+
+color:transparent;
+
+text-shadow:
+0 0 20px #8a2eff;
+
+}
+
+
+
+header p{
+
+color:#aaa;
+margin-top:15px;
+
+}
+
+
+
+/* PANEL */
+
+
+.panel{
+
+max-width:800px;
+
+margin:auto;
+
+background:#111522dd;
+
+border:2px solid #8a2eff;
+
+border-radius:25px;
+
+padding:35px;
+
+box-shadow:
+0 0 30px #8a2eff55;
+
+}
+
+
+
+label{
+
+display:block;
+
+margin-top:20px;
+
+color:#00c8ff;
+
+}
+
+
+
+
+input[type="file"]{
+
+width:100%;
+
+margin-top:10px;
+
+padding:15px;
+
+background:#050510;
+
+border:1px solid #00ff88;
+
+border-radius:15px;
+
+color:white;
+
+}
+
+
+
+textarea{
+
+width:100%;
+
+height:130px;
+
+margin-top:10px;
+
+background:#050510;
+
+color:white;
+
+border:1px solid #8a2eff;
+
+border-radius:15px;
+
+padding:15px;
+
+resize:none;
+
+}
+
+
+
+select{
+
+width:100%;
+
+margin-top:10px;
+
+padding:15px;
+
+background:#050510;
+
+color:white;
+
+border:1px solid #00c8ff;
+
+border-radius:15px;
+
+}
+
+
+
+button{
+
+width:100%;
+
+margin-top:35px;
+
+padding:18px;
+
+border-radius:30px;
+
+background:#050510;
+
+border:2px solid #00ff88;
+
+color:white;
+
+font-size:18px;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+
+
+button:hover{
+
+background:#00ff88;
+
+color:black;
+
+box-shadow:
+
+0 0 30px #00ff88;
+
+}
+
+
+
+/* Resultado */
+
+
+.result{
+
+margin-top:35px;
+
+background:#080912;
+
+border:1px solid #00c8ff;
+
+padding:25px;
+
+border-radius:20px;
+
+text-align:center;
+
+}
+
+
+
+.result h2{
+
+color:#00ff88;
+
+margin-bottom:15px;
+
+}
+
+
+
+.download{
+
+display:inline-block;
+
+margin-top:20px;
+
+padding:12px 25px;
+
+border-radius:20px;
+
+border:2px solid #8a2eff;
+
+color:white;
+
+text-decoration:none;
+
+}
+
+
+
+.download:hover{
+
+background:#8a2eff;
+
+}
+
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+
+<header>
+
+<h1>
+🎨 MAKE TEXTURE
+</h1>
+
+<p>
+Genera texturas pixel art para modelos Minecraft
+</p>
+
+
+</header>
+
+
+
+
+<div class="panel">
+
+
+
+<label>
+Subir modelo
+</label>
+
+
+<input type="file" accept=".bbmodel,.json,.png">
+
+
+
+<label>
+Descripción de la textura
+</label>
+
+
+<textarea placeholder="Ejemplo: Armadura de hielo azul con detalles brillantes estilo Minecraft..."></textarea>
+
+
+
+<label>
+Resolución Pixel Art
+</label>
+
+
+<select>
+
+<option>8x8</option>
+
+<option>16x16</option>
+
+<option>32x32</option>
+
+<option>64x64</option>
+
+<option>128x128</option>
+
+</select>
+
+
+
+
+<label>
+Estilo visual
+</label>
+
+
+<select>
+
+<option>Minecraft Vanilla</option>
+
+<option>Fantasy</option>
+
+<option>Dark</option>
+
+<option>Sci-Fi</option>
+
+<option>Cartoon</option>
+
+<option>Retro Pixel</option>
+
+</select>
+
+
+
+
+<button>
+⚡ GENERAR TEXTURA
+</button>
+
+
+
+
+<div class="result">
+
+
+<h2>
+Resultado IA
+</h2>
+
+
+<p>
+
+Aquí aparecerá la textura generada:
+
+<br><br>
+
+🖼️ texture.png
+
+<br>
+
+🎨 Pixel Art optimizado
+
+<br>
+
+📦 Compatible con Minecraft
+
+</p>
+
+
+
+<a href="#" class="download">
+
+DESCARGAR PNG
+
+</a>
+
+
+</div>
+
+
+
+</div>
+
+
+
+</body>
+
+</html>
